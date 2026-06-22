@@ -1,14 +1,14 @@
 {
   "name": "parcel-vanilla-starter",
-  "private": true,
   "version": "0.0.0",
   "source": "src/index.html",
   "scripts": {
     "start": "parcel",
-    "build": "parcel build"
+    "build": "parcel build",
+    "deploy": "parcel build --public-url /its-alright-bro && gh-pages -d dist"
   },
-  "dependencies": {},
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "parcel": "^2.14.0"
   }
 }
